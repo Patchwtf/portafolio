@@ -6,10 +6,12 @@ import { ExperienceComponent } from './components/experience/experience';
 import { Projects } from './components/projects/projects';
 import { Certifications } from './components/certifications/certifications';
 import { About } from './components/about/about';
+import { Contact } from './components/contact/contact';
+
 
 @Component({
   selector: 'app-root',
-  imports:[Hero, Navbar, LanguageToggle, ExperienceComponent, Projects, Certifications, About],
+  imports:[Hero, Navbar, LanguageToggle, ExperienceComponent, Projects, Certifications, About, Contact],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

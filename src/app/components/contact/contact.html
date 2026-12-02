@@ -1,0 +1,117 @@
+<section class="contact" id="contacto">
+
+    <div class="contact__container">
+
+        <h2 class="contact__title">
+            06 — {{ languageService.text().contact.title }}
+        </h2>
+
+        <div class="contact__divider"></div>
+
+        <div class="contact__introduction">
+            <h3>{{ languageService.text().contact.heading }}</h3>
+            <p>{{ languageService.text().contact.description }}</p>
+        </div>
+
+        <div class="contact__content">
+
+            <!-- FORMULARIO -->
+            <form class="contact__form" [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+
+                <div class="contact__field">
+
+                    <label for="contact-email">
+            {{ languageService.text().contact.emailLabel }}
+          </label>
+
+                    <input id="contact-email" type="email" name="email" formControlName="email" autocomplete="email" [placeholder]="languageService.text().contact.emailPlaceholder" [attr.aria-invalid]="
+              contactForm.controls.email.invalid &&
+              contactForm.controls.email.touched
+            " /> @if ( contactForm.controls.email.touched && contactForm.controls.email.hasError('required') ) {
+                    <p class="contact__error">
+                        {{ languageService.text().contact.required }}
+                    </p>
+                    } @else if ( contactForm.controls.email.touched && contactForm.controls.email.hasError('email') ) {
+                    <p class="contact__error">
+                        {{ languageService.text().contact.invalidEmail }}
+                    </p>
+                    }
+
+                </div>
+
+                <div class="contact__field">
+
+                    <label for="contact-message">
+            {{ languageService.text().contact.messageLabel }}
+          </label>
+
+                    <textarea id="contact-message" name="message" formControlName="message" rows="6" [placeholder]="languageService.text().contact.messagePlaceholder" [attr.aria-invalid]="
+              contactForm.controls.message.invalid &&
+              contactForm.controls.message.touched
+            "></textarea> @if ( contactForm.controls.message.touched && contactForm.controls.message.hasError('required') ) {
+                    <p class="contact__error">
+                        {{ languageService.text().contact.required }}
+                    </p>
+                    } @else if ( contactForm.controls.message.touched && contactForm.controls.message.hasError('minlength') ) {
+                    <p class="contact__error">
+                        {{ languageService.text().contact.minMessage }}
+                    </p>
+                    }
+
+                </div>
+
+                <div class="contact__actions">
+                    <button type="submit" [disabled]="isSending()">
+            {{
+              isSending()
+                ? languageService.text().contact.sending
+                : languageService.text().contact.submit
+            }}
+          </button>
+                </div>
+
+                @if (status() === 'success') {
+                <p class="contact__success" role="status">
+                    {{ languageService.text().contact.success }}
+                </p>
+                } @if (status() === 'error') {
+                <p class="contact__error" role="alert">
+                    {{ languageService.text().contact.error }}
+                </p>
+                }
+
+            </form>
+
+            <!-- REDES SOCIALES -->
+            <aside class="contact__social">
+
+                <h3>
+                    {{ languageService.text().contact.socialTitle }}
+                </h3>
+
+                <a href="https://github.com/Patchwtf" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+
+                <a href="https://www.linkedin.com/in/jhosbyn-daniel-guill%C3%A9n-ortiz-a0b28a191/" target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+
+
+                <a href="mailto:jhosbyndaniel@gmail.com">
+          Email ↗
+        </a>
+
+            </aside>
+
+        </div>
+
+        <a class="contact__back" href="#inicio">
+      {{ languageService.text().contact.backToTop }}
+      <span>↑</span>
+    </a>
+
+    </div>
+
+</section>

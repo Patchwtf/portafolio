@@ -234,6 +234,31 @@ export const translations = {
 
       nextSection: 'Contacto',
     },
+
+    contact: {
+      title: 'Contacto',
+      heading: '¿Te gustaría conversar sobre algún proyecto u oportunidad laboral?',
+      description: 'Escríbeme y me pondré en contacto contigo.',
+
+      emailLabel: 'Correo electrónico',
+      emailPlaceholder: 'tu@correo.com',
+
+      messageLabel: 'Mensaje',
+      messagePlaceholder: 'Escribe tu mensaje aquí...',
+
+      submit: 'Enviar mensaje',
+      sending: 'Enviando...',
+
+      required: 'Este campo es obligatorio.',
+      invalidEmail: 'Introduce un correo electrónico válido.',
+      minMessage: 'El mensaje debe contener al menos 10 caracteres.',
+
+      success: 'Tu mensaje se ha enviado correctamente.',
+      error: 'No se pudo enviar el mensaje. Inténtalo nuevamente.',
+
+      socialTitle: 'También puedes encontrarme en',
+      backToTop: 'Volver al inicio',
+    },
   },
 
   en: {
@@ -470,6 +495,31 @@ export const translations = {
         'I enjoy exploring new technologies and expanding my knowledge of cybersecurity, automation, cloud computing, and software development.',
 
       nextSection: 'Contact',
+    },
+
+    contact: {
+      title: 'Contact',
+      heading: 'Would you like to discuss a project or job opportunity?',
+      description: 'Send me a message and I will get back to you.',
+
+      emailLabel: 'Email address',
+      emailPlaceholder: 'you@example.com',
+
+      messageLabel: 'Message',
+      messagePlaceholder: 'Write your message here...',
+
+      submit: 'Send message',
+      sending: 'Sending...',
+
+      required: 'This field is required.',
+      invalidEmail: 'Enter a valid email address.',
+      minMessage: 'Your message must contain at least 10 characters.',
+
+      success: 'Your message has been sent successfully.',
+      error: 'Unable to send your message. Please try again.',
+
+      socialTitle: 'You can also find me on',
+      backToTop: 'Back to top',
     },
   },
 } as const;
