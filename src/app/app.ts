@@ -5,10 +5,11 @@ import { LanguageToggle } from './components/language-toggle/language-toggle';
 import { ExperienceComponent } from './components/experience/experience';
 import { Projects } from './components/projects/projects';
 import { Certifications } from './components/certifications/certifications';
+import { About } from './components/about/about';
 
 @Component({
   selector: 'app-root',
-  imports:[Hero, Navbar, LanguageToggle, ExperienceComponent, Projects, Certifications],
+  imports:[Hero, Navbar, LanguageToggle, ExperienceComponent, Projects, Certifications, About],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

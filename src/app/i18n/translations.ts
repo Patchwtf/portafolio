@@ -190,6 +190,50 @@ export const translations = {
       verify: 'Verificar credencial',
       nextSection: 'Sobre mí',
     },
+
+    about: {
+      title: 'Sobre mí',
+
+      role: 'Ingeniero de Software · Ingeniero de Ciberseguridad',
+
+      description:
+        'Soy Ingeniero en Desarrollo de Software con experiencia en administración de plataformas empresariales, desarrollo de aplicaciones e infraestructura tecnológica. Mi trayectoria profesional se ha enfocado en DevSecOps, OpenShift, Kubernetes, integración de servicios y ciberseguridad. Actualmente continúo especializándome en seguridad informática mediante estudios de maestría y proyectos independientes.',
+
+      educationTitle: 'Educación',
+
+      education: [
+        {
+          institution: 'UNIR — Universidad Internacional de La Rioja',
+          degree: 'Maestría en Ciberseguridad',
+          period: 'Febrero 2026 — Actualidad',
+        },
+        {
+          institution: 'Universidad Tecmilenio',
+          degree: 'Ingeniería en Desarrollo de Software',
+          period: 'Agosto 2019 — Mayo 2023',
+        },
+      ],
+
+      languagesTitle: 'Idiomas',
+
+      languages: [
+        {
+          name: 'Español',
+          level: 'Nativo',
+        },
+        {
+          name: 'Inglés',
+          level: 'B2',
+        },
+      ],
+
+      interestsTitle: 'Intereses',
+
+      interests:
+        'Me interesa explorar nuevas tecnologías, profundizar en ciberseguridad, automatización, cloud computing y desarrollo de software.',
+
+      nextSection: 'Contacto',
+    },
   },
 
   en: {
@@ -382,6 +426,50 @@ export const translations = {
       viewCertificate: 'View certificate',
       verify: 'Verify credential',
       nextSection: 'About me',
+    },
+
+    about: {
+      title: 'About Me',
+
+      role: 'Software Engineer · Cybersecurity Engineer',
+
+      description:
+        'I am a Software Development Engineer with experience in enterprise platform administration, application development, and IT infrastructure. My professional background focuses on DevSecOps, OpenShift, Kubernetes, service integration, and cybersecurity. I am currently expanding my cybersecurity expertise through graduate studies and independent projects.',
+
+      educationTitle: 'Education',
+
+      education: [
+        {
+          institution: 'UNIR — International University of La Rioja',
+          degree: "Master's Degree in Cybersecurity",
+          period: 'February 2026 — Present',
+        },
+        {
+          institution: 'Tecmilenio University',
+          degree: "Bachelor's Degree in Software Development Engineering",
+          period: 'August 2019 — May 2023',
+        },
+      ],
+
+      languagesTitle: 'Languages',
+
+      languages: [
+        {
+          name: 'Spanish',
+          level: 'Native',
+        },
+        {
+          name: 'English',
+          level: 'B2',
+        },
+      ],
+
+      interestsTitle: 'Interests',
+
+      interests:
+        'I enjoy exploring new technologies and expanding my knowledge of cybersecurity, automation, cloud computing, and software development.',
+
+      nextSection: 'Contact',
     },
   },
 } as const;

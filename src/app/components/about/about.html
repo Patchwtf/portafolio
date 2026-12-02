@@ -1,0 +1,99 @@
+<section class="about" id="sobre-mi">
+
+    <div class="about__container">
+
+        <!-- Encabezado -->
+        <h2 class="about__title">
+            05 — {{ languageService.text().about.title }}
+        </h2>
+
+        <div class="about__divider"></div>
+
+        <!-- Fotografía -->
+        <div class="about__photo">
+            <div class="about__photo-placeholder">
+                <span>JG</span>
+            </div>
+        </div>
+
+        <!-- Información -->
+        <div class="about__content">
+
+            <!-- Columna izquierda -->
+            <div class="about__personal">
+
+                <h3>Jhosbyn Daniel Guillén Ortiz</h3>
+
+                <p class="about__role">
+                    {{ languageService.text().about.role }}
+                </p>
+
+                <p class="about__description">
+                    {{ languageService.text().about.description }}
+                </p>
+
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="about__details">
+
+                <div class="about__education">
+
+                    <h3>
+                        {{ languageService.text().about.educationTitle }}
+                    </h3>
+
+                    @for ( education of languageService.text().about.education; track education.institution ) {
+                    <div class="about__education-item">
+
+                        <h4>{{ education.degree }}</h4>
+
+                        <p>{{ education.institution }}</p>
+
+                        <span>{{ education.period }}</span>
+
+                    </div>
+                    }
+
+                </div>
+
+                <div class="about__languages">
+
+                    <h3>
+                        {{ languageService.text().about.languagesTitle }}
+                    </h3>
+
+                    @for ( language of languageService.text().about.languages; track language.name ) {
+                    <p>
+                        {{ language.name }} — {{ language.level }}
+                    </p>
+                    }
+
+                </div>
+
+                <div class="about__interests">
+
+                    <h3>
+                        {{ languageService.text().about.interestsTitle }}
+                    </h3>
+
+                    <p>
+                        {{ languageService.text().about.interests }}
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Navegación -->
+        <a class="about__scroll" href="#contacto">
+      {{ languageService.text().about.nextSection }}
+
+      <span>↓</span>
+    </a>
+
+    </div>
+
+</section>
