@@ -173,6 +173,23 @@ export const translations = {
         },
       ],
     },
+
+    certifications: {
+      title: 'Certificaciones y formación',
+      all: 'Todas',
+      security: 'Ciberseguridad',
+      cloud: 'Cloud y DevOps',
+      development: 'Desarrollo',
+      data: 'IA y Datos',
+      agile: 'Agile y Scrum',
+
+      issued: 'Emisión',
+      expires: 'Vencimiento',
+      notSpecified: 'No indicado',
+      viewCertificate: 'Ver certificado',
+      verify: 'Verificar credencial',
+      nextSection: 'Sobre mí',
+    },
   },
 
   en: {
@@ -348,6 +365,23 @@ export const translations = {
           demoUrl: '',
         },
       ],
+    },
+
+    certifications: {
+      title: 'Certifications and Training',
+      all: 'All',
+      security: 'Cybersecurity',
+      cloud: 'Cloud and DevOps',
+      development: 'Development',
+      data: 'AI and Data',
+      agile: 'Agile and Scrum',
+
+      issued: 'Issued',
+      expires: 'Expires',
+      notSpecified: 'Not specified',
+      viewCertificate: 'View certificate',
+      verify: 'Verify credential',
+      nextSection: 'About me',
     },
   },
 } as const;

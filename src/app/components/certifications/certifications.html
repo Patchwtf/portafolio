@@ -1,0 +1,34 @@
+<section class="certifications" id="certificaciones">
+
+    <div class="certifications__container">
+
+        <h2 class="certifications__title">
+            04 — {{ languageService.text().certifications.title }}
+        </h2>
+
+        <div class="certifications__divider"></div>
+
+        <div class="certifications__filters">
+
+            @for (filter of filters; track filter) {
+            <button type="button" [class.active]="selectedFilter() === filter" [attr.aria-pressed]="selectedFilter() === filter" (click)="selectFilter(filter)">
+          {{ languageService.text().certifications[filter] }}
+        </button> }
+
+        </div>
+
+        <div class="certifications__grid">
+
+            @for (certificate of filteredCertificates(); track certificate.id) {
+            <app-certificate-card [certificate]="certificate" [labels]="languageService.text().certifications" [language]="languageService.language()" /> }
+
+        </div>
+
+        <a class="certifications__scroll" href="#sobre-mi">
+      {{ languageService.text().certifications.nextSection }}
+      <span>↓</span>
+    </a>
+
+    </div>
+
+</section>

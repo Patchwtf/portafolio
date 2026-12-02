@@ -1,0 +1,42 @@
+<article class="certificate-card">
+
+    <div class="certificate-card__preview">
+        <img [src]="certificate().image" [alt]="certificate().title" loading="lazy" />
+    </div>
+
+    <div class="certificate-card__body">
+
+        <p class="certificate-card__issuer">
+            {{ certificate().issuer }}
+        </p>
+
+        <h3>{{ certificate().title }}</h3>
+
+        <div class="certificate-card__dates">
+
+            <p>
+                {{ labels().issued }}: {{ formatDate(certificate().issuedAt) }}
+            </p>
+
+            <p>
+                {{ labels().expires }}: @if (certificate().expiresAt; as expiry) { {{ formatDate(expiry) }} } @else { {{ labels().notSpecified }} }
+            </p>
+
+        </div>
+
+        <div class="certificate-card__actions">
+
+            <a [href]="certificate().pdfUrl" target="_blank" rel="noopener noreferrer">
+        {{ labels().viewCertificate }}
+        ↗
+      </a> @if (certificate().verificationUrl) {
+            <a [href]="certificate().verificationUrl" target="_blank" rel="noopener noreferrer">
+          {{ labels().verify }}
+          ↗
+        </a> }
+
+        </div>
+
+    </div>
+
+</article>
